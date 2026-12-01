@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ติดต่อ | อธิษฐาน รัตนาสาธิต</title><script src="https://cdn.tailwindcss.com"></script><link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet"><style>body{font-family:'Prompt',sans-serif}</style></head><body class="bg-pink-50 text-gray-800"><div id="navbar"></div><main>
+<section class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-2 gap-10">
+<div><h1 class="text-3xl font-semibold text-pink-600">ติดต่อฉัน</h1>
+<ul class="mt-6 space-y-3 text-gray-700"><li>📧 athitthan.example@email.com</li><li>📞 08x-xxx-xxxx</li><li>💬 Line: @athitthan</li><li>📷 Instagram: @athitthan.pf</li></ul>
+<!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qrcode.png (ตัวอย่างสร้างจาก api.qrserver.com ไม่ใช่ Unsplash) -->
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me/ti/p/example" alt="QR Code Line" class="mt-6 w-40 h-40 object-cover rounded-2xl bg-white p-2 shadow"></div>
+<form id="cf" class="bg-white rounded-3xl shadow p-6 space-y-4 h-fit">
+<div><label class="text-sm">ชื่อ</label><input required class="w-full mt-1 border border-pink-200 rounded-xl px-4 py-2 focus:outline-pink-400"></div>
+<div><label class="text-sm">อีเมล</label><input type="email" required class="w-full mt-1 border border-pink-200 rounded-xl px-4 py-2 focus:outline-pink-400"></div>
+<div><label class="text-sm">ข้อความ</label><textarea required rows="4" class="w-full mt-1 border border-pink-200 rounded-xl px-4 py-2 focus:outline-pink-400"></textarea></div>
+<button class="w-full py-3 rounded-full bg-pink-400 text-white hover:bg-pink-500">ส่งข้อความ</button><p id="ok" class="hidden text-center text-pink-600">ขอบคุณค่ะ ส่งข้อความเรียบร้อยแล้ว (เดโม)</p></form></section>
+</main><div id="footer"></div><script src="main.js"></script><script>cf.onsubmit=e=>{e.preventDefault();ok.classList.remove("hidden");cf.reset()}</script></body></html>
